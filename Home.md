@@ -1,6 +1,9 @@
 # Documentación del backend de GERB
 
 ### Endpoints de la API
+|Método|Ruta|Descripción|
+|------|----|-----------|
+|GET|placeholder|placeholder|
 
 ### Diagrama de Arquitectura
 <img width="780" height="475" alt="image" src="https://github.com/user-attachments/assets/418016b2-a7e3-4116-90f3-58047014b22f" />
